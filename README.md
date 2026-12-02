@@ -33,6 +33,7 @@ One honest sentence, because honesty is the entire brand: **this method does not
 
 - **Full text:** https://github.com/TheUpperHandMethod/the-upper-hand-blueprint/blob/main/Blueprint%20v0.1
 - **Free on Gumroad** ($0+, email signup for revisions and grade publications): https://theupperhandmethod.gumroad.com/l/theupperhandmethod
+- December 1, 2026 grades: published whatever they say — [GRADES-2026-12-01.md](GRADES-2026-12-01.md)
 - **Start small:** the blueprint's starter kit is one pre-commitment, one ledger, and one 20-minute weekly review. Add the rest in the order given — systems built all at once die all at once.
 
 ## What this is not
