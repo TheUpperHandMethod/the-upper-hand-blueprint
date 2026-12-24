@@ -38,6 +38,10 @@ One honest sentence, because honesty is the entire brand: **this method does not
 - Blueprint revisions v0.2 (December 2, 2026): the revisions the December 1 grades forced — [REVISIONS.md](REVISIONS.md)
 - **Start small:** the blueprint's starter kit is one pre-commitment, one ledger, and one 20-minute weekly review. Add the rest in the order given — systems built all at once die all at once.
 
+## From Claim to Judgment
+
+A free six-step worksheet for turning a claim into a judgment you can defend: the claim in one sentence → the primary source → what the claim omits and what its retellings changed → what acting on it costs → your judgment → what would change it. Ships with two worked examples — one is our own publicly corrected grade; the other traces a fictional vendor claim through three retellings. Single HTML file, no accounts or analytics; the Markdown version works in any editor.
+
 ## What this is not
 
 It is not a productivity multiplier, an income system, or a promise. It does not replace domain skill — a ledger will faithfully record a bad operator's bad calls and grade them WRONG with perfect accuracy. It does not run itself; budget roughly 20–30 minutes a week for a small system. And it does not fix a dishonest operator: every mechanism here can be gamed by the person keeping the records. The method assumes the operator would rather be accurate than comfortable.
